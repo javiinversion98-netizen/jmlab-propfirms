@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JMLAB · Prop Firms al día</title>
+<meta name="description" content="Condiciones, precios, reglas y novedades de Apex, Topstep, Tradeify, MyFundedFutures, FTMO Futures, FundedNext, Take Profit Trader y Alpha Futures, revisadas cada día.">
+<meta property="og:title" content="JMLAB · Prop Firms al día">
+<meta property="og:description" content="Compara prop firms de futuros y entérate de cada cambio de reglas, precios y payouts.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: mesa de datos de un diario financiero: directa, fiable, sin adornos
+   IDEA: el tablón de condiciones de un broker: una fila por firma, actualizada cada mañana
+   PICTURE: el comparador de cuentas 50K, grande, justo bajo el titular
+   COLOUR and TYPE: cielo #4fb3e8, tinta #10223a, naranja #ff7a1a para cambios; noche #0b1726; Outfit + Inter
+   LAYOUT: banda con titular y cifras, comparador, novedades filtrables, fichas por firma con anclas */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1f8);--mute:light-dark(#4a5d73,#9fb3c6);
+--sky:light-dark(#4fb3e8,#14324c);--skyink:light-dark(#0b1d33,#e8f1f8);--line:light-dark(#dfe7ee,#22384f);
+--card:light-dark(#f5f9fc,#102136);--hot:#ff7a1a;--mid:light-dark(#a86f00,#f2c14e);--low:light-dark(#5f7a90,#8aa3b8);--ok:light-dark(#1f8a5b,#4cc38a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sky);color:var(--skyink)}
+.brand{font:600 15px/1 Outfit,sans-serif;margin-bottom:22px;display:flex;gap:10px;align-items:center}
+.brand b{background:var(--skyink);color:var(--sky);padding:5px 8px;border-radius:6px}
+.top h1{font-size:clamp(32px,5vw,52px);font-weight:700;max-width:20ch}
+.top p{margin:14px 0 0;max-width:62ch;font-size:17px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 44px;margin-top:26px}
+.stat b{display:block;font:600 clamp(26px,3.6vw,38px)/1 Outfit,sans-serif}
+.stat span{font-size:14px}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border:1px solid var(--line);border-radius:99px}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--ink)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:72px}
+h2{font-size:30px;font-weight:600}
+.lead{color:var(--mute);margin:8px 0 20px;max-width:70ch}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);padding:10px 12px;border-bottom:2px solid var(--line)}
+td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;font-family:Outfit,Inter,sans-serif;font-size:17px}
+td:first-child a{text-decoration:none}
+.nw{white-space:nowrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--low);vertical-align:1px}
+.dot.ok{background:var(--ok)}.dot.chg{background:var(--hot)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+select:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.log{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.log li{display:grid;grid-template-columns:120px 170px minmax(0,1fr);gap:6px 18px;padding:15px 0;border-bottom:1px solid var(--line)}
+.d{color:var(--mute);font-size:14px;white-space:nowrap}
+.f{font-weight:600}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;margin-right:8px;color:#fff;white-space:nowrap}
+.alta{background:var(--hot)}.media{background:var(--mid);color:#10223a}.baja{background:var(--low)}
+.empty{color:var(--mute);padding:16px 0;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:24px;font-weight:600}
+.meta{font-size:14px;color:var(--mute);margin:8px 0 14px}
+.grp{margin-top:12px}
+.grp h4{margin:0 0 4px;font-size:13px;font-weight:600;color:var(--mute)}
+.grp ul{margin:0;padding-left:18px}
+.grp li{margin:3px 0}
+.src{margin-top:14px;font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px}
+.note{font-size:13px;color:var(--mute);margin-top:22px;max-width:80ch}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media(max-width:600px){.log li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:12px;font-weight:600;font-family:Inter,sans-serif}.stack td:empty{display:none}.stack td:first-child{padding-inline-start:0}.stack td:first-child::before{display:none}}
+@media(prefers-reduced-motion:no-preference){.card,.log li{animation:in .4s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="brand"><b>JMLAB</b> Prop Firms al día</div>
+  <h1>Las condiciones de 8 prop firms de futuros, revisadas cada mañana</h1>
+  <p>Precios, drawdown, consistencia, payouts y novedades de Apex, Topstep, Tradeify, MyFundedFutures, FTMO Futures, FundedNext, Take Profit Trader y Alpha Futures, en un solo sitio.</p>
+  <div class="stats" id="stats"></div>
+</div></header>
+
+<nav class="scroll" id="nav" aria-label="Secciones"></nav>
+
+<section class="band" id="comparador"><div class="wrap">
+  <h2>Comparador rápido</h2>
+  <p class="lead">La referencia es una cuenta de 50K, que todas ofrecen. Toca el nombre de una firma para ver su ficha completa.</p>
+  <table class="stack" id="cmp">
+    <thead><tr><th>Firma</th><th>Modelo de pago</th><th>Precio 50K</th><th>Drawdown</th><th>Consistencia</th><th>Reparto</th><th>Activación</th><th>Revisado</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</div></section>
+
+<section class="band" id="novedades" style="padding-top:0"><div class="wrap">
+  <h2>Novedades y cambios</h2>
+  <p class="lead">Cada cambio en reglas, precios, cuentas o pagos queda registrado con su fecha y su fuente.</p>
+  <div class="filters">
+    <select id="fFirma" aria-label="Filtrar por firma"><option value="">Todas las firmas</option></select>
+    <select id="fImp" aria-label="Filtrar por importancia"><option value="">Cualquier importancia</option><option value="alta">Alta</option><option value="media">Media</option><option value="baja">Baja</option></select>
+  </div>
+  <ul class="log" id="log"></ul>
+</div></section>
+
+<section class="band" id="firmas" style="padding-top:0"><div class="wrap">
+  <h2>Ficha de cada firma</h2>
+  <p class="lead">Las cifras van en orden de tamaño de cuenta: si pone $1.500 / $3.000 / $6.000, corresponde a 25K / 50K / 100K, salvo que se indique otra cosa.</p>
+  <div class="grid" id="grid"></div>
+  <p class="note">Los datos se recopilan de las webs y centros de ayuda oficiales y, cuando una web oficial no deja leerse, de reseñas independientes recientes. Las prop firms cambian sus condiciones a menudo y casi siempre tienen descuentos activos: comprueba siempre el precio final en la web oficial antes de comprar. Esto no es asesoramiento financiero.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">JMLAB · Prop Firms al día · Última revisión <span id="foot"></span></div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//.test(String(u||''))?esc(u):'#';
+const slug=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const fdate=d=>{if(!d)return '—';const s=String(d);
+  if(/^\d{4}-\d{2}$/.test(s)){const t=new Date(s+'-01T12:00:00');return isNaN(t)?esc(s):t.toLocaleDateString('es-ES',{month:'short',year:'numeric'})}
+  const t=new Date(s.length===10?s+'T12:00:00':s);return isNaN(t)?esc(s):t.toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'})};
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(render).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">No se han podido cargar los datos. Recarga la página.</p>'});
+function render(D){
+const firmas=D.firmas||[];
+const cambios=(D.cambios||[]).slice().sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+const recientes=cambios.filter(c=>{const t=new Date(String(c.fecha).length===7?c.fecha+'-01':c.fecha);return !isNaN(t)&&(Date.now()-t)<30*864e5}).length;
+
+document.getElementById('stats').innerHTML=[
+  [fdate(D.ultima_revision),'última revisión'],
+  [String(firmas.length),'firmas vigiladas'],
+  [String(recientes),'cambios en los últimos 30 días'],
+  [String(cambios.filter(c=>c.importancia==='alta').length),'cambios importantes registrados']
+].map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+document.getElementById('foot').textContent=fdate(D.ultima_revision).replace(/&[^;]+;/g,'');
+
+document.getElementById('nav').innerHTML='<a href="#comparador">Comparador</a><a href="#novedades">Novedades</a>'+firmas.map(f=>`<a href="#${slug(f.nombre)}">${esc(f.nombre)}</a>`).join('');
+
+const st=f=>f.estado==='cambio'?'chg':f.estado==='sin cambios'?'ok':'';
+document.querySelector('#cmp tbody').innerHTML=firmas.map(f=>{const x=f.ficha||{};
+  return `<tr><td><a href="#${slug(f.nombre)}">${esc(f.nombre)}</a></td><td>${esc(x.modelo)}</td><td>${esc(x.precio50k)}</td><td>${esc(x.drawdown)}</td><td>${esc(x.consistencia)}</td><td>${esc(x.reparto)}</td><td>${esc(x.activacion)}</td><td class="nw"><span class="dot ${st(f)}"></span>${fdate(f.revisado)}</td></tr>`}).join('');
+
+const selF=document.getElementById('fFirma'),selI=document.getElementById('fImp');
+selF.insertAdjacentHTML('beforeend',[...new Set(cambios.map(c=>c.firma))].map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join(''));
+const drawLog=()=>{const F=selF.value,I=selI.value;
+  const L=cambios.filter(c=>(!F||c.firma===F)&&(!I||c.importancia===I));
+  document.getElementById('log').innerHTML=L.length?L.map(c=>{const imp=['alta','media','baja'].includes(c.importancia)?c.importancia:'baja';
+    return `<li><span class="d">${fdate(c.fecha)}</span><span class="f">${esc(c.firma)}</span><span><span class="tag ${imp}">${esc(imp)}</span>${esc(c.resumen)}${c.fuente?` · <a href="${url(c.fuente)}" target="_blank" rel="noopener">fuente</a>`:''}</span></li>`}).join('')
+    :'<li><p class="empty">No hay cambios con estos filtros.</p></li>'};
+selF.addEventListener('change',drawLog);selI.addEventListener('change',drawLog);drawLog();
+
+document.getElementById('grid').innerHTML=firmas.map(f=>{
+  const groups=[];const idx={};
+  for(const c of (f.condiciones||[])){const m=String(c).match(/^([^:]{2,40}):\s*(.*)$/);const k=m?m[1]:'General',v=m?m[2]:c;
+    if(!(k in idx)){idx[k]=groups.length;groups.push([k,[]])}groups[idx[k]][1].push(v)}
+  const body=groups.length?groups.map(([k,vs])=>`<div class="grp"><h4>${esc(k)}</h4><ul>${vs.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></div>`).join(''):'<p class="empty">Pendiente de la primera revisión.</p>';
+  return `<article class="card" id="${slug(f.nombre)}"><h3>${esc(f.nombre)}</h3>
+  <div class="meta"><span class="dot ${st(f)}"></span>${esc(f.estado||'pendiente')} · revisado ${fdate(f.revisado)}</div>${body}
+  <div class="src">Fuentes: ${(f.fuentes||[]).map(u=>`<a href="${url(u)}" target="_blank" rel="noopener">${esc(String(u).replace(/^https?:\/\/(www\.)?/,'').split('/')[0])}</a>`).join('')}</div></article>`}).join('');
+}
+}
+</script>
+</body>
+</html>

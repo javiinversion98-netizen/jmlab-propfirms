@@ -1,0 +1,283 @@
+{
+  "ultima_revision": "2026-11-27",
+  "cambios": [
+    {
+      "fecha": "2026-11",
+      "firma": "Topstep",
+      "importancia": "media",
+      "resumen": "Topstep Labs lanza 4 drops nuevos: 50K Daily Payouts+ (EOD $119 y Static $149, payouts diarios de hasta $1.500) y Static Combines de 100K ($199) y 150K ($279).",
+      "fuente": "https://help.topstep.com/en/articles/15520357-topstep-labs"
+    },
+    {
+      "fecha": "2026-10",
+      "firma": "Topstep",
+      "importancia": "media",
+      "resumen": "Topstep Labs: llega el 50K Static Drawdown Combine ($149, MLL estático $2.000) y varias Challenges de payout fijo de edición limitada.",
+      "fuente": "https://help.topstep.com/en/articles/15520357-topstep-labs"
+    },
+    {
+      "fecha": "2026-09",
+      "firma": "FTMO Futures",
+      "importancia": "media",
+      "resumen": "FTMO lanza FTMO Futures (en Beta), un producto separado de su challenge de CFD, con planes Growth y Pro de 50K, 100K y 150K.",
+      "fuente": "https://ftmo.com/en/futures/comparison-table/"
+    },
+    {
+      "fecha": "2026-07-12",
+      "firma": "Alpha Futures",
+      "importancia": "alta",
+      "resumen": "NinjaTrader rompe con Alpha Futures, que deja de abrir cuentas en NinjaTrader/Tradovate, cierra el plan Premium con reembolsos y pasa al resto de planes a su plataforma propia, AlphaTrader. El 15 de julio anunció que pagaría por tandas los payouts Premium aprobados.",
+      "fuente": "https://saveonpropfirms.com/prop-firms/alpha-futures/history"
+    },
+    {
+      "fecha": "2026-07-07",
+      "firma": "Alpha Futures",
+      "importancia": "media",
+      "resumen": "Alpha Futures lanza el plan Direct: cuenta sin evaluación con pago único y una consistencia del 20% por ciclo de payout.",
+      "fuente": "https://fundedtrading.com/propfirm/alpha-futures/"
+    },
+    {
+      "fecha": "2026-04-28",
+      "firma": "Topstep",
+      "importancia": "media",
+      "resumen": "Topstep sube el precio del Combine sin cuota de activación: el de 50K pasa a $95 al mes.",
+      "fuente": "https://help.topstep.com/en/articles/9208217-topstep-pricing"
+    },
+    {
+      "fecha": "2026-03-18",
+      "firma": "Take Profit Trader",
+      "importancia": "media",
+      "resumen": "El paso de PRO a PRO+ (cuenta live, 90/10) pasa a ser automático.",
+      "fuente": "https://ptv-dev.pages.dev/blog/takeprofittrader-accounts-overview"
+    },
+    {
+      "fecha": "2026-03",
+      "firma": "Tradeify",
+      "importancia": "alta",
+      "resumen": "Tradeify 3.0: todas las cuentas pasan a pago único, cambian las reglas de drawdown y llega el modelo Elite Live.",
+      "fuente": "https://phidiaspropfirm.com/education/tradeify-vs-takeprofittrader"
+    },
+    {
+      "fecha": "2026-03-01",
+      "firma": "Apex Trader Funding",
+      "importancia": "alta",
+      "resumen": "Apex 4.0: nuevas cuentas EOD e intradía con pago único, sin regla MAE ni RR, payouts automáticos y consistencia del 50% en la PA. Las cuentas Legacy mantienen las reglas antiguas.",
+      "fuente": "https://phidiaspropfirm.com/education/apex-trader-funding-4-0-explained"
+    }
+  ],
+  "firmas": [
+    {
+      "nombre": "Apex Trader Funding",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Pago único por evaluación",
+        "precio50k": "Lista alta; descuentos del 80–90% casi siempre",
+        "drawdown": "EOD o intradía (a elegir)",
+        "consistencia": "No en evaluación · 50% en PA",
+        "reparto": "100% de los primeros $25K, luego 90%",
+        "activacion": "Sí en la PA (hay versión sin activación, más cara)"
+      },
+      "condiciones": [
+        "Cuentas: Apex 4.0 desde el 1 de marzo de 2026, con tamaños de 25K, 50K, 100K y 150K, cada uno con drawdown EOD o intradía. Las cuentas Legacy siguen con las reglas antiguas.",
+        "Evaluación: objetivo $1.500 / $3.000 / $6.000 / $9.000 y drawdown máximo $1.000 / $2.000 / $3.000 / $4.000 (25K/50K/100K/150K).",
+        "Evaluación: DLL solo en las cuentas EOD ($500 / $1.000 / $1.500 / $2.000); las intradía no tienen DLL. Contratos máximos 4 / 6 / 8 / 12.",
+        "Evaluación: 30 días naturales para pasar, sin días mínimos, sin regla de consistencia y sin resets.",
+        "Activación: la PA se activa en un plazo de 7 días tras pasar, pagando cuota de activación salvo en la versión sin activación.",
+        "Payouts: mínimo $500, 5 días cualificados por payout, consistencia del 50% y máximo 6 payouts por PA.",
+        "Cuentas: hasta 20 PA activas a la vez.",
+        "Precio: precios de lista elevados con descuentos del 80–90% casi permanentes. Mira el precio final en el checkout."
+      ],
+      "fuentes": [
+        "https://apextraderfunding.com",
+        "https://damnpropfirms.com/futures-prop-firms/apex-trader-funding/",
+        "https://phidiaspropfirm.com/education/apex-trader-funding-4-0-explained"
+      ]
+    },
+    {
+      "nombre": "Topstep",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Suscripción mensual",
+        "precio50k": "$49/mes + $149 al pasar, o $95/mes sin activación",
+        "drawdown": "MLL trailing de fin de día",
+        "consistencia": "50% en el Combine",
+        "reparto": "90/10",
+        "activacion": "$149 (Standard) · $0 (sin activación)"
+      },
+      "condiciones": [
+        "Precio: plan Standard a $49 / $99 / $199 al mes (50K/100K/150K), más $149 de activación al pasar.",
+        "Precio: plan sin activación a $95 / $149 / $229 al mes. Los resets cuestan lo mismo que la mensualidad.",
+        "Combine: objetivo $3.000 / $6.000 / $9.000 y MLL de $2.000 / $3.000 / $4.500.",
+        "Combine: consistencia del 50% (el mejor día debe ser menos de la mitad del beneficio). Sin límite de tiempo.",
+        "Express Funded: reparto 90/10 y un máximo de 5 XFA activas.",
+        "Plataforma: los Combines nuevos solo se ofrecen en TopstepX.",
+        "Topstep Labs: drops experimentales de cantidad limitada. Algunos acaban pasando al programa normal y otros no.",
+        "Topstep Labs: Static Combines a la venta en cualquier momento. 25K a $75 (MLL estático de $1.000), 50K a $149 ($2.000), 100K a $199 ($4.000) y 150K a $279 ($6.000), todos con consistencia del 55%.",
+        "Topstep Labs: $250K Freedom Combine a $499, con objetivo de $15.000, MLL de $10.000 y tope de payout de $25.000.",
+        "Topstep Labs (noviembre 2026): 50K Daily Payouts+ en versión EOD ($119) y Static ($149), con payouts diarios de hasta $1.500.",
+        "Topstep Labs: Challenges de payout fijo ($1,5K, $3K y $6K) en tiradas limitadas. El Launchpad de $10 es solo por invitación.",
+        "Topstep Labs: las XFA conseguidas en Labs cuentan para el límite de 5."
+      ],
+      "fuentes": [
+        "https://help.topstep.com/en/articles/14289835-topstep-pricing-and-payment-questions",
+        "https://www.topstep.com/labs",
+        "https://help.topstep.com/en/articles/15520357-topstep-labs"
+      ]
+    },
+    {
+      "nombre": "Tradeify",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Pago único",
+        "precio50k": "Growth $145 · Select $174",
+        "drawdown": "Trailing EOD",
+        "consistencia": "Select 40% en evaluación · Growth 35% en payouts",
+        "reparto": "90/10 (sim) · 80/20 Elite Live",
+        "activacion": "$0"
+      },
+      "condiciones": [
+        "Precio: todas las cuentas son de pago único, sin suscripción ni cuota de activación (Tradeify 3.0).",
+        "Growth: 25K $99, 50K $145, 100K $255 y 150K $369. Tiene DLL y una consistencia del 35% en los payouts.",
+        "Select: 25K $109, 50K $174, 100K $265, 150K $369 y 300K $570. Consistencia del 40% solo en evaluación y sin DLL. También hay variantes con 30% y 50% de consistencia.",
+        "Lightning (fondeo directo): 25K $345, 50K $492, 100K $660 y 150K $796. Consistencia progresiva (20% → 25% → 30%) y sin resets.",
+        "Reparto: 90/10 en las cuentas sim y 80/20 en Elite Live.",
+        "Resets Growth: $60 / $95 / $169 / $229."
+      ],
+      "fuentes": [
+        "https://intercom.help/tradeify/en/articles/14369021-tradeify-pricing-reference",
+        "https://tradeify.co"
+      ]
+    },
+    {
+      "nombre": "MyFundedFutures",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Suscripción mensual",
+        "precio50k": "Builder ~$153 · Rapid ~$209 (lista)",
+        "drawdown": "EOD en evaluación · Rapid intradía en sim funded",
+        "consistencia": "50% Rapid/Pro · 30% Rapid EOD · Builder sin",
+        "reparto": "Rapid 90/10 · Pro y Builder 80/20",
+        "activacion": "$0"
+      },
+      "condiciones": [
+        "Planes: a la venta Builder, Rapid, Rapid EOD y Pro. Ninguno tiene cuota de activación.",
+        "Builder: objetivo $1.500 / $3.000 / $6.000 / $9.000 y MLL EOD de $1.000 / $2.000 / $3.000 / $4.500 (25K–150K). DLL con pausa suave de $600 / $1.000 / $1.750 / $2.500. Un día mínimo y sin consistencia.",
+        "Rapid: mismos objetivos y MLL que Builder, sin DLL, consistencia del 50% en evaluación y 2 días mínimos. En sim funded el drawdown es intradía, con payouts diarios y reparto 90/10.",
+        "Rapid EOD: solo 25K y 50K. Consistencia del 30%, 4 días mínimos y regla de inactividad de 7 días.",
+        "Pro: 50K, 100K y 150K. Consistencia del 50% en evaluación, 2 días mínimos, payouts cada 14 días y reparto 80/20.",
+        "Precio (lista, septiembre 2026): Builder $105 / $153; Rapid $145 / $209 / $356 / $463; Pro $265 / $401 / $557. Los descuentos del 40–50% son frecuentes."
+      ],
+      "fuentes": [
+        "https://help.myfundedfutures.com/en/articles/11802636-traders-evaluation-simplified",
+        "https://phidiaspropfirm.com/?p=17326"
+      ]
+    },
+    {
+      "nombre": "FTMO Futures",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Suscripción mensual (Beta)",
+        "precio50k": "Growth $119 · Pro $139",
+        "drawdown": "Trailing EOD",
+        "consistencia": "Growth 40% · Pro 50% (solo en evaluación)",
+        "reparto": "90/10",
+        "activacion": "$0"
+      },
+      "condiciones": [
+        "Producto: separado del challenge de CFD de FTMO y en fase Beta. Planes Growth y Pro en 50K, 100K y 150K.",
+        "Growth: $119 / $169 / $229 al mes. Drawdown EOD de $2.000 / $3.000 / $4.500, sin DLL en evaluación y con DLL suave en sim-funded ($1.000 / $2.000 / $3.000).",
+        "Pro: $139 / $199 / $269 al mes. Drawdown EOD de $3.000 / $4.500 / $6.000 y DLL estricto de $1.000 / $1.500 / $2.000.",
+        "Evaluación: objetivo de $3.000 / $6.000 / $9.000 en ambos planes. Contratos máximos 5 / 10 / 15 minis.",
+        "Payouts: en Growth, 4 días cualificados y retiras el 50% (tope de $2.500 / $3.000 / $4.000). En Pro, 5 días y el 100% (tope de $5.000 / $6.000 / $8.000). Retiro mínimo de $20.",
+        "Resets: Growth $109 / $159 / $219 y Pro $129 / $189 / $259. Máximo 3 cuentas sim-funded a la vez."
+      ],
+      "fuentes": [
+        "https://ftmo.com/en/futures/comparison-table/",
+        "https://ftmo.com/en/futures/faq/how-do-the-growth-and-pro-products-differ/"
+      ]
+    },
+    {
+      "nombre": "FundedNext Futures",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Pago único",
+        "precio50k": "Rapid $149,99 · Flex $74,99 (con cupón)",
+        "drawdown": "Trailing EOD",
+        "consistencia": "Depende del modelo · Direct 20%",
+        "reparto": "90% (Rapid/Direct) · 95% (Flex)",
+        "activacion": "$0"
+      },
+      "condiciones": [
+        "Modelos: Rapid (versiones Pro y Daily), Flex y Direct, este último sin evaluación. Todos de pago único.",
+        "Rapid Pro y Rapid Daily: 25K $64,99, 50K $149,99 y 100K $249,99 en la primera compra con cupón (base $125,99 / $299,99 / $483,99). Se puede pasar en un día y el drawdown es EOD.",
+        "Rapid Pro: add-on opcional de límite diario, entre $44,99 y $199,99 en la primera compra.",
+        "Flex: 50K $74,99, 100K $144,99 y 150K $259,99 en las dos primeras compras con cupón. Objetivos bajos, sin DLL ni buffer y 95% de reparto.",
+        "Direct: 50K $144,99, 100K $309,99 y 150K $399,99 en la primera compra. Reparto del 90% y consistencia del 20% de forma permanente."
+      ],
+      "fuentes": [
+        "https://helpfutures.fundednext.com/en/articles/17228899-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+        "https://fundednext.com/static/futures/flex"
+      ]
+    },
+    {
+      "nombre": "Take Profit Trader",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Suscripción mensual",
+        "precio50k": "$170/mes + $130 de activación",
+        "drawdown": "EOD en el Test · intradía en PRO",
+        "consistencia": "50% en el Test",
+        "reparto": "80/20 en PRO · 90/10 en PRO+",
+        "activacion": "$130 (se elimina con códigos)"
+      },
+      "condiciones": [
+        "Test: $150 / $170 / $245 / $330 / $360 al mes (25K / 50K / 75K / 100K / 150K).",
+        "Test: objetivo de $1.500 / $3.000 / $4.500 / $6.000 / $9.000, drawdown EOD de $1.500 / $2.000 / $2.500 / $3.000 / $4.500 y sin DLL.",
+        "Test: consistencia del 50% y contratos máximos 3 / 6 / 9 / 12 / 15.",
+        "PRO: activación de $130 (el código NOFEE40 la elimina y rebaja el Test un 40%). Drawdown intradía, reparto 80/20 y retiros desde el primer día por encima del buffer.",
+        "PRO: buffer de $26.500 / $52.000 / $77.500 / $103.000 / $154.500.",
+        "PRO+: cuenta live con reparto 90/10 y drawdown EOD. Desde marzo de 2026 la promoción es automática.",
+        "Resets del Test: $79 / $99 / $139 / $169 / $199."
+      ],
+      "fuentes": [
+        "https://takeprofittrader.com",
+        "https://phidiaspropfirm.com/?p=16967",
+        "https://saveonpropfirms.com/prop-firms/take-profit-trader/accounts"
+      ]
+    },
+    {
+      "nombre": "Alpha Futures",
+      "estado": "sin cambios",
+      "revisado": "2026-11-27",
+      "ficha": {
+        "modelo": "Suscripción mensual (Direct: pago único)",
+        "precio50k": "Zero $119/mes · Advanced $139/mes",
+        "drawdown": "Trailing EOD",
+        "consistencia": "Zero: sin en eval, 40% en qualified · Advanced 40–50%",
+        "reparto": "90%",
+        "activacion": "Zero $0 · Advanced $149"
+      },
+      "condiciones": [
+        "Planes: activos Zero, Advanced y Direct (sin evaluación). Premium se cerró el 12 de julio de 2026 y Standard se retiró el 1 de mayo de 2026.",
+        "Plataforma: desde julio de 2026 usa su propia plataforma, AlphaTrader, tras perder NinjaTrader y Tradovate.",
+        "Zero: $79 / $119 / $239 al mes (25K / 50K / 100K). Objetivo de $1.500 / $3.000 / $6.000, MLL de $1.000 / $2.000 / $3.000 y Daily Loss Guard de $500 / $1.000 / $2.000. Sin consistencia en evaluación y 40% en qualified.",
+        "Advanced: $139 / $279 / $419 al mes (50K / 100K / 150K). Objetivo de $4.000 / $8.000 / $12.000, MLL de $1.750 / $3.500 / $5.250 y sin Daily Loss Guard. Consistencia del 40–50% (su web da las dos cifras).",
+        "Direct: pago único de unos $349 / $519 / $689 / $859 (25K a 150K), con consistencia del 20% por ciclo y reparto del 90%.",
+        "Payouts: hasta 4 al mes tras 5 días ganadores de más de $200.",
+        "Aviso: tras cerrar Premium hubo retrasos con los payouts pendientes. Alpha dijo el 15 de julio que los pagaría por tandas."
+      ],
+      "fuentes": [
+        "https://fundedtrading.com/propfirm/alpha-futures/",
+        "https://saveonpropfirms.com/prop-firms/alpha-futures/history",
+        "https://alpha-futures.com"
+      ]
+    }
+  ]
+}
